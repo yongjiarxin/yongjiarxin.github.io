@@ -1,44 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Yong Jiar Xin — Data Engineering student at Universiti Teknologi Malaysia.">
+  <title>Yong Jiar Xin | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
-
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
-    </section>
-
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
-    </section>
-
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
-
-  <footer><p>© 2026 Your Name</p></footer>
-</body>
-</html>
+<div class="scroll-progress" id="progress"></div><div class="noise"></div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Go to home"><span class="brand-icon">JX</span> YJX<span class="cyan">.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Contact <b>↗</b></a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-grid"></div><div class="hero-copy reveal">
+    <p class="eyebrow"><i class="live-dot"></i> PORTFOLIO / 2026</p><p class="hello">Hello, I'm</p>
+    <h1>Yong Jiar<br><span class="gradient">Xin.</span></h1>
+    <h2>Data Engineering Student <em>/</em> Curious Builder</h2>
+    <p class="intro">Exploring the intersection of data, software and intelligent systems — learning by building, experimenting and solving real problems.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↘</span></a><a class="btn secondary" href="#contact">Get in touch <span>↗</span></a></div>
+    <div class="hero-meta"><span>⌖ Malaysia</span><span>Universiti Teknologi Malaysia</span></div>
+  </div>
+  <div class="hero-art reveal"><div class="orbit o1"></div><div class="orbit o2"></div>
+    <div class="portrait"><div class="portrait-head"><span>PROFILE_001</span><span>● AVAILABLE</span></div><img src="assets/images/profile.jpg" alt="Portrait of Yong Jiar Xin"><div class="portrait-foot"><span>YONG JIAR XIN</span><span>DATA / SYSTEMS</span></div></div>
+    <div class="float-card fc1"><b>⌘</b><span><small>FOCUS</small><strong>Data & Code</strong></span></div>
+    <div class="float-card fc2"><i></i><span><small>STATUS</small><strong>Learning & building</strong></span></div><div class="coords">03°08' N<br>101°42' E</div>
+  </div><a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+</section>
+<section class="section wrap" id="about"><div class="heading reveal"><p class="eyebrow">01 / INTRODUCTION</p><h2>A little about <span class="gradient">me.</span></h2></div>
+  <div class="about-grid"><p class="big-statement reveal">Curiosity is where every good project begins.</p><div class="body-copy reveal">
+    <p>I'm a Computer Science (Data Engineering) undergraduate at Universiti Teknologi Malaysia (UTM). I'm building my foundations in programming and data systems while exploring how technology can connect software, hardware and people.</p>
+    <p>My experience spans administrative work, customer-facing roles and collaborative technical projects. These experiences have helped me develop communication, adaptability, teamwork and a practical approach to problem-solving.</p>
+    <p class="muted">Outside coursework, I enjoy learning new things, exploring creative ideas and turning concepts into something tangible.</p>
+    <div class="chips"><span>Always learning</span><span>Hands-on mindset</span><span>Team-oriented</span></div>
+  </div></div>
+</section>
+<section class="section wrap" id="education"><div class="heading reveal"><p class="eyebrow">02 / ACADEMIC JOURNEY</p><h2>Where I <span class="gradient">learn.</span></h2></div>
+  <div class="timeline">
+    <article class="timeline-row reveal"><div class="timeline-date">CURRENT</div><div class="timeline-pin"></div><div class="glass-card"><div class="card-meta"><span class="tag">UNDERGRADUATE</span><span>EDU_02</span></div><h3>Universiti Teknologi Malaysia <a href="https://www.utm.my/" target="_blank" rel="noreferrer" aria-label="Visit UTM website">↗</a></h3><h4>Bachelor of Computer Science (Data Engineering)</h4><p>Building knowledge in computing, programming and the foundations of data engineering.</p><a class="inline-link" href="https://www.utm.my/" target="_blank" rel="noreferrer">Explore UTM ↗</a></div></article>
+    <article class="timeline-row reveal"><div class="timeline-date">COMPLETED</div><div class="timeline-pin"></div><div class="glass-card"><div class="card-meta"><span class="tag">FOUNDATION</span><span>EDU_01</span></div><h3>Universiti Teknologi Malaysia</h3><h4>Foundation in Physical Science</h4><p>Developed a foundation in scientific thinking, mathematics and analytical problem-solving.</p><a class="inline-link" href="https://www.utm.my/" target="_blank" rel="noreferrer">Explore UTM ↗</a></div></article>
+  </div>
+</section>
+<section class="section wrap" id="experience"><div class="heading reveal"><p class="eyebrow">03 / PROFESSIONAL EXPERIENCE</p><h2>Experience beyond <span class="gradient">the classroom.</span></h2><p class="section-intro">Different roles, different environments — each one taught me something valuable.</p></div>
+  <div class="experience-grid">
+    <article class="experience-card reveal"><span class="number">01</span><div class="exp-icon">▤</div><p class="eyebrow">ADMINISTRATION</p><h3>Insurance Claim Administrative Assistant</h3><h4>Proton · Full-time</h4><p>Supported insurance claim administration and document-related processes in a professional automotive environment.</p><div class="chips"><span>Documentation</span><span>Coordination</span><span>Accuracy</span></div></article>
+    <article class="experience-card reveal"><span class="number">02</span><div class="exp-icon">◉</div><p class="eyebrow">HOSPITALITY</p><h3>Barista</h3><h4>Customer service & café operations</h4><p>Prepared beverages and supported daily café operations while delivering friendly customer service in a fast-paced environment.</p><div class="chips"><span>Customer service</span><span>Teamwork</span><span>Time management</span></div></article>
+    <article class="experience-card reveal"><span class="number">03</span><div class="exp-icon">文</div><p class="eyebrow">EDUCATION</p><h3>Chinese Language Tutor</h3><h4>Part-time</h4><p>Helped learners understand Chinese language concepts through explanation, patience and structured guidance.</p><div class="chips"><span>Communication</span><span>Teaching</span><span>Adaptability</span></div></article>
+  </div>
+</section>
+<section class="section wrap" id="projects"><div class="heading reveal"><p class="eyebrow">04 / SELECTED WORK</p><h2>Things I've <span class="gradient">built.</span></h2><p class="section-intro">A growing collection of experiments, coursework and projects. More work will be added as I keep learning.</p></div>
+  <article class="featured-project reveal"><div class="project-photo"><img src="assets/images/airost-team.jpg" alt="AIROST project team with their robotics prototype"><span class="photo-label">FIELDWORK / AIROST</span><span class="photo-number">01</span></div>
+    <div class="project-details"><div class="card-meta"><span class="tag bright-tag">FEATURED PROJECT</span><span>PROJECT_001</span></div><h3>AIROST</h3><h4>Autonomous Robotics & IoT Project</h4>
+      <p>A collaborative robotics project exploring embedded systems, sensor integration and Bluetooth-based control. The prototype uses a Raspberry Pi Pico W as its controller and combines line sensing, colour detection and motor control.</p>
+      <div class="spec-grid"><div><small>CONTROLLER</small><b>Raspberry Pi Pico W</b></div><div><small>COLOUR SENSOR</small><b>Adafruit TCS34725</b></div><div><small>MOTOR DRIVER</small><b>Cytron Maker Pi Pico</b></div><div><small>COMMUNICATION</small><b>Bluetooth</b></div></div>
+      <div class="chips"><span>Embedded C++</span><span>IoT</span><span>Sensor integration</span><span>Robotics</span></div>
+      <a class="btn primary" href="https://github.com/yongjiarxin" target="_blank" rel="noreferrer">Explore my GitHub <span>↗</span></a>
+      <p class="fine-print">Built collaboratively. Additional build photos, code and a detailed system walkthrough can be added to this project page as they become available.</p>
+    </div>
+  </article>
+  <div class="project-grid"><article class="project-placeholder reveal"><div class="placeholder-visual"><span>02</span><b>＋</b></div><div><span class="tag">SPACE RESERVED</span><h3>Data Engineering Project</h3><p>A future database, data processing or analytics project will be featured here.</p></div></article>
+    <article class="project-placeholder reveal"><div class="placeholder-visual alt"><span>03</span><b>＋</b></div><div><span class="tag">SPACE RESERVED</span><h3>Software Development</h3><p>A future application, web development or programming project will be featured here.</p></div></article></div>
+</section>
+<section class="section wrap" id="skills"><div class="heading reveal"><p class="eyebrow">05 / TOOLKIT</p><h2>Tools I'm <span class="gradient">exploring.</span></h2><p class="section-intro">A snapshot of my current learning toolkit — this list will grow with experience.</p></div>
+  <div class="skills-grid">
+    <article class="skill-card reveal"><span class="skill-symbol">&lt;/&gt;</span><h3>Programming & Web</h3><div class="skill-items"><span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="skill-card reveal"><span class="skill-symbol">⌁</span><h3>Hardware & Systems</h3><div class="skill-items"><span>Raspberry Pi Pico W</span><span>Arduino ecosystem</span><span>Sensor integration</span><span>Bluetooth control</span></div></article>
+    <article class="skill-card reveal"><span class="skill-symbol">▦</span><h3>Tools & Workflow</h3><div class="skill-items"><span>GitHub</span><span>VS Code</span><span>Code::Blocks</span><span>Canva</span></div></article>
+    <article class="skill-card reveal"><span class="skill-symbol">◎</span><h3>Professional Skills</h3><div class="skill-items"><span>Problem-solving</span><span>Communication</span><span>Team collaboration</span><span>Adaptability</span></div></article>
+  </div><p class="fine-print">Skills reflect tools and areas I've worked with or am currently learning; proficiency develops through continued practice.</p>
+</section>
+<section class="contact" id="contact"><div class="wrap contact-inner reveal"><p class="eyebrow">06 / CONTACT</p><h2>Have an idea?<br><span class="gradient">Let's connect.</span></h2><p>I'm open to learning opportunities, collaborations and conversations about technology.</p>
+  <div class="actions"><a class="btn primary" href="https://github.com/yongjiarxin" target="_blank" rel="noreferrer">Visit my GitHub <span>↗</span></a><button class="btn secondary" id="copyProfile" type="button">Copy GitHub link <span>⧉</span></button></div><p class="copy-status" id="copyStatus" aria-live="polite"></p>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Yong Jiar Xin</span><span>Designed with curiosity <b>✳</b> Built to keep growing.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+<script src="js/script.js"></script>
+</body></html>
