@@ -1,17 +1,22 @@
-# Yong Jiar Xin — Personal Portfolio
+# Yong Jiar Xin — SCST1133 E-Portfolio
 
-A responsive personal portfolio website built with HTML, CSS and vanilla JavaScript.
+**Website:** https://yongjiarxin.github.io/
 
-## Preview locally
-Open `index.html` in a browser.
+## Upload these files to `yongjiarxin.github.io`
+Keep all files in this ZIP together at the repository root. Do not move the CSS, JavaScript, or photos into a separate folder.
 
-## Deploy with GitHub Pages
-1. Upload the contents of this folder to the root of your `yongjiarxin.github.io` repository.
-2. In GitHub, open **Settings → Pages**.
-3. Select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
-4. Your site will be published at `https://yongjiarxin.github.io/`.
+- `index.html` — complete portfolio page
+- `style.css` — cosmic theme and responsive layout
+- `script.js` — navigation, scroll progress, reveal effects and link-copy interaction
+- `jiar-xin-portrait.jpg` — profile photo
+- `airost-project.jpg` — AIROST project photo
+- `cosmic-background.jpg` — cosmic background overlay
+- `industry-talk/S04-G11 (2).pdf` — Industry Talk report
 
-## Personalise before publishing
-- Update the contact links in `index.html` once you decide which email and LinkedIn profile to show.
-- Add more AIROST build photos to `assets/images/` and create a gallery in the Projects section.
-- Add dates and exact role details to the Experience section if desired.
+The AIROST project card links to https://github.com/yongjiarxin/Airost_project. The Industry Talk card opens the PDF in this repository.
+
+## Publish
+GitHub repository: `yongjiarxin/yongjiarxin.github.io`
+GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+
+Before final academic submission, make sure the evidence and reflections accurately represent your own work and follow your lecturer's acknowledgement requirements.
