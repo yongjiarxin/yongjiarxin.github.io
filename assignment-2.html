@@ -36,10 +36,10 @@
     <article class="panel report-viewer-panel">
       <div class="report-viewer-heading">
         <div><span class="panel-label">ARTIFACT · GROUP REPORT (PDF)</span><h2>ORTECH Industry Talk Report</h2></div>
-        <a class="viewer-expand" href="https://github.com/yongjiarxin/S04-G11/blob/main/ORTECH%20REPORT.pdf" target="_blank" rel="noreferrer">Open Full Report ↗</a>
+        <a class="viewer-expand" href="https://github.com/yongjiarxin/S04-G11/blob/main/ORTECH%20REPORT.pdf" target="_blank" rel="noopener noreferrer">Open Full Report ↗</a>
       </div>
-      <iframe class="report-pdf-frame" src="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fyongjiarxin%2FS04-G11%2Fmain%2FORTECH%2520REPORT.pdf" title="Preview of the first pages of the SCST1133 Assignment 2 ORTECH report" loading="lazy" referrerpolicy="no-referrer"></iframe>
-      <div class="report-viewer-footer"><span>SCST1133 · Assignment 02 · ORTECH</span><a href="https://github.com/yongjiarxin/S04-G11/blob/main/ORTECH%20REPORT.pdf" target="_blank" rel="noreferrer">View PDF on GitHub ↗</a></div>
+      <div class="report-first-page" data-pdf-url="https://raw.githubusercontent.com/yongjiarxin/S04-G11/main/ORTECH%20REPORT.pdf" aria-label="First page preview of SCST1133 Assignment 2 ORTECH report"><div class="report-preview-loading">Loading report cover…</div><canvas class="report-cover-canvas"></canvas><p class="report-preview-error" hidden>Preview could not load. Use “Open full report” to view the PDF.</p></div>
+      <div class="report-viewer-footer"><span>SCST1133 · Assignment 02 · ORTECH</span><a href="https://github.com/yongjiarxin/S04-G11/blob/main/ORTECH%20REPORT.pdf" target="_blank" rel="noopener noreferrer">Open full report on GitHub ↗</a></div>
     </article>
 
     <aside class="panel report-reflection-panel">
@@ -56,5 +56,33 @@
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Yong Jiar Xin · A26CS0467</span><span>Made with curiosity <b>✦</b></span><a href="#">BACK TO TOP ↑</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function () {
+  const preview = document.querySelector('.report-first-page');
+  if (!preview || !window.pdfjsLib) return;
+  const canvas = preview.querySelector('.report-cover-canvas');
+  const loading = preview.querySelector('.report-preview-loading');
+  const error = preview.querySelector('.report-preview-error');
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  pdfjsLib.getDocument(preview.dataset.pdfUrl).promise
+    .then(pdf => pdf.getPage(1))
+    .then(page => {
+      const maxWidth = Math.min(preview.clientWidth - 28, 760);
+      const base = page.getViewport({ scale: 1 });
+      const viewport = page.getViewport({ scale: maxWidth / base.width });
+      const ratio = window.devicePixelRatio || 1;
+      canvas.width = Math.floor(viewport.width * ratio);
+      canvas.height = Math.floor(viewport.height * ratio);
+      canvas.style.width = viewport.width + 'px';
+      canvas.style.height = viewport.height + 'px';
+      const context = canvas.getContext('2d');
+      context.setTransform(ratio, 0, 0, ratio, 0, 0);
+      return page.render({ canvasContext: context, viewport }).promise;
+    })
+    .then(() => { loading.hidden = true; canvas.hidden = false; })
+    .catch(() => { loading.hidden = true; error.hidden = false; });
+})();
+</script>
 <script src="script.js"></script>
 </body></html>
