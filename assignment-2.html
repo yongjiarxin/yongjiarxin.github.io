@@ -25,10 +25,7 @@
         <p class="assignment-subtitle">A closer look at how analytics engineering connects business needs, people and technology to build reliable data solutions.</p>
         <div class="assignment-two-tags"><span>INDUSTRY INSIGHTS</span><span>PROJECT WORKFLOW</span><span>DATA SOLUTIONS</span></div>
       </div>
-      <figure class="ortech-speaker-portrait">
-        <img src="https://raw.githubusercontent.com/yongjiarxin/yongjiarxin.github.io/main/assets/ortech-speaker.jpg" alt="Muhammad Haziq, ORTECH Analytics Engineering industry talk speaker">
-        <figcaption><span>INDUSTRY SPEAKER</span><strong>Muhammad Haziq</strong><small>Manager, Analytics Engineering · ORTECH</small></figcaption>
-      </figure>
+      <div class="ortech-team-note"><span class="panel-label">INDUSTRY TALK · GROUP REPORT</span><strong>People, practice &amp; data solutions</strong><p>The report cover below presents the guest speaker together with our project team.</p></div>
     </div>
   </section>
 
@@ -59,29 +56,53 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
-  const preview = document.querySelector('.report-first-page');
-  if (!preview || !window.pdfjsLib) return;
-  const canvas = preview.querySelector('.report-cover-canvas');
-  const loading = preview.querySelector('.report-preview-loading');
-  const error = preview.querySelector('.report-preview-error');
-  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-  pdfjsLib.getDocument(preview.dataset.pdfUrl).promise
-    .then(pdf => pdf.getPage(1))
-    .then(page => {
-      const maxWidth = Math.min(preview.clientWidth - 28, 760);
-      const base = page.getViewport({ scale: 1 });
-      const viewport = page.getViewport({ scale: maxWidth / base.width });
-      const ratio = window.devicePixelRatio || 1;
-      canvas.width = Math.floor(viewport.width * ratio);
-      canvas.height = Math.floor(viewport.height * ratio);
+  async function renderFirstPage() {
+    const preview = document.querySelector('.report-first-page');
+    if (!preview) return;
+    const canvas = preview.querySelector('.report-cover-canvas');
+    const loading = preview.querySelector('.report-preview-loading');
+    const error = preview.querySelector('.report-preview-error');
+    if (!window.pdfjsLib) {
+      loading.hidden = true;
+      error.textContent = 'The preview library did not load. Please use “Open Full Report” to read the PDF.';
+      error.hidden = false;
+      return;
+    }
+    try {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      const task = pdfjsLib.getDocument({
+        url: preview.dataset.pdfUrl,
+        disableRange: true,
+        disableStream: true,
+        withCredentials: false
+      });
+      const pdf = await task.promise;
+      const page = await pdf.getPage(1);
+      const width = Math.max(240, preview.clientWidth - 36);
+      const original = page.getViewport({ scale: 1 });
+      const scale = Math.min(width / original.width, 1.35);
+      const viewport = page.getViewport({ scale });
+      const ratio = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(viewport.width * ratio);
+      canvas.height = Math.round(viewport.height * ratio);
       canvas.style.width = viewport.width + 'px';
       canvas.style.height = viewport.height + 'px';
-      const context = canvas.getContext('2d');
+      const context = canvas.getContext('2d', { alpha: false });
       context.setTransform(ratio, 0, 0, ratio, 0, 0);
-      return page.render({ canvasContext: context, viewport }).promise;
-    })
-    .then(() => { loading.hidden = true; canvas.hidden = false; })
-    .catch(() => { loading.hidden = true; error.hidden = false; });
+      context.fillStyle = '#ffffff';
+      context.fillRect(0, 0, viewport.width, viewport.height);
+      await page.render({ canvasContext: context, viewport }).promise;
+      canvas.hidden = false;
+      loading.hidden = true;
+      error.hidden = true;
+    } catch (err) {
+      loading.hidden = true;
+      error.textContent = 'The report cover preview could not be loaded. Use “Open Full Report” to view the PDF.';
+      error.hidden = false;
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderFirstPage);
+  else renderFirstPage();
 })();
 </script>
 <script src="script.js"></script>
