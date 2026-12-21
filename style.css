@@ -29,3 +29,6 @@
 .talk-image-credit{font-size:9px;color:var(--muted);margin:18px 0 0}
 .talk-image-credit a{color:var(--cyan)}
 @media(max-width:760px){.talk-feature-grid{grid-template-columns:1fr}.talk-speaker-image-wrap{height:320px}.talk-event-details{grid-template-columns:1fr}.talk-report-card{padding:23px}}
+
+.talk-direct-pdf{display:inline-block;margin:13px 0 0 14px;color:var(--cyan);font-size:11px}
+@media(max-width:560px){.talk-direct-pdf{margin-left:0}}
