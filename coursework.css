@@ -101,3 +101,10 @@
 .coursework-cover-ortech:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(4,16,37,.12),rgba(4,16,37,.0) 62%,rgba(5,32,56,.1))}
 .coursework-cover-ortech strong,.coursework-cover-ortech .cover-topic,.coursework-cover-ortech .cover-number,.coursework-cover-ortech small{z-index:2}
 @media(max-width:560px){.coursework-speaker-thumb{right:0;width:48%;height:100%}}
+
+/* PDF cover preview: render only page one, never trigger a download. */
+.report-first-page{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;min-height:0;padding:18px;background:#f4f5f7;overflow:hidden}
+.report-first-page canvas{display:block;max-width:100%;height:auto;box-shadow:0 5px 22px rgba(0,0,0,.18);background:#fff}
+.report-cover-canvas[hidden],.report-preview-error[hidden],.report-preview-loading[hidden]{display:none}
+.report-preview-loading,.report-preview-error{color:#334155;font-size:13px;padding:24px;text-align:center}
+.report-preview-error{color:#9f1239}
