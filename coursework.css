@@ -1,0 +1,42 @@
+/* Coursework cards and assignment detail pages — additive styles */
+.coursework-section{padding-top:88px;padding-bottom:92px}
+.coursework-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.coursework-card{overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.coursework-card:hover{transform:translateY(-5px);border-color:rgba(123,223,242,.48)}
+.coursework-cover{min-height:220px;padding:23px 25px;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.coursework-cover:after{content:"";position:absolute;width:235px;height:235px;border:1px solid rgba(255,255,255,.22);border-radius:50%;right:-55px;top:-70px;box-shadow:0 0 0 25px rgba(255,255,255,.035),0 0 0 52px rgba(255,255,255,.025)}
+.cover-creative{background:linear-gradient(118deg,#111b42 0%,#354a91 55%,#258fae 100%)}
+.cover-ortech{background:linear-gradient(118deg,#07172f 0%,#0b3e71 56%,#1685a3 100%)}
+.coursework-cover .cover-label{font:9px 'DM Mono',monospace;letter-spacing:.14em;color:#b9eafa;position:relative;z-index:1}
+.coursework-cover strong{font-size:clamp(34px,4vw,49px);line-height:.94;letter-spacing:-.06em;color:#fff;margin:14px 0 9px;position:relative;z-index:1}
+.coursework-cover .cover-topic{font-size:10px;font-weight:800;letter-spacing:.07em;color:#8fe5f2;position:relative;z-index:1}
+.coursework-cover .cover-number{position:absolute;right:20px;bottom:8px;font:64px 'DM Mono',monospace;color:rgba(255,255,255,.12)}
+.coursework-cover small{font:8px 'DM Mono',monospace;letter-spacing:.1em;color:#d0e7f4;margin-top:17px;position:relative;z-index:1}
+.coursework-body{padding:23px 24px 25px;display:flex;flex-direction:column;flex:1}
+.coursework-meta{display:flex;justify-content:space-between;gap:10px;color:#8998bb;font:8px 'DM Mono',monospace;letter-spacing:.08em}
+.coursework-meta span:first-child{color:var(--cyan)}
+.coursework-body h3{font-size:19px;line-height:1.35;margin:14px 0 8px}
+.coursework-body>p{font-size:11px;line-height:1.85;color:var(--muted);margin:0;min-height:62px}
+.coursework-tags{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}
+.coursework-tags span{border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:9px;color:#c6d0eb}
+.coursework-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.coursework-actions .btn{font-size:10px;padding:10px 14px}
+.coursework-actions .text-link{font-size:10px}
+.assignment-hero{padding:70px 0 34px}
+.assignment-hero .back-link{display:inline-block;color:var(--cyan);font-size:11px;margin-bottom:22px}
+.assignment-hero h1{font-size:clamp(38px,6vw,66px);line-height:1.02;letter-spacing:-.06em;margin:12px 0}
+.assignment-hero .assignment-subtitle{color:var(--muted);max-width:720px;font-size:14px}
+.assignment-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(250px,.7fr);gap:18px;align-items:start;padding-bottom:90px}
+.assignment-content,.assignment-aside{padding:26px}
+.assignment-content h2{font-size:20px;margin:0 0 12px}
+.assignment-content h3{font-size:14px;color:#e8eaff;margin:22px 0 6px}
+.assignment-content p,.assignment-content li{font-size:12px;line-height:1.9;color:#bdc7e1}
+.assignment-content ul{padding-left:19px}
+.assignment-block{padding:18px 0;border-bottom:1px solid var(--line)}
+.assignment-block:last-child{border-bottom:0}
+.assignment-aside{position:sticky;top:96px}
+.assignment-aside .panel-label{margin-bottom:16px}
+.assignment-aside p{font-size:11px;color:var(--muted)}
+.assignment-aside .btn{width:100%;justify-content:center;margin-top:10px}
+.assignment-note{font-size:10px;color:#8996b5;line-height:1.8;margin-top:18px}
+@media(max-width:760px){.coursework-grid{grid-template-columns:1fr}.coursework-cover{min-height:190px}.assignment-layout{grid-template-columns:1fr}.assignment-aside{position:static}}

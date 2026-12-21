@@ -1,0 +1,42 @@
+JIAR XIN PORTFOLIO — ADDITIVE COURSEWORK UPDATE
+
+This update is designed to ADD to your existing website, not replace it.
+It keeps your current profile, learning journey, evidence, AIROST project,
+Industry Talk, Reflection, Summary, Sources and Contact sections intact.
+
+FILES
+- coursework-section.html : add one Coursework navigation link and the new
+  homepage section containing the two assignment cards.
+- coursework.css          : styles for the new cards and detail pages.
+- assignment-1.html       : detail page for Assignment 1, Creative Thinking.
+- assignment-2.html       : detail page for Assignment 2, ORTECH.
+
+APPLY TO yongjiarxin.github.io
+1. Upload coursework.css, assignment-1.html and assignment-2.html to the ROOT
+   of the yongjiarxin.github.io repository.
+2. Open index.html and make THREE additive edits:
+   a. Inside <head>, after the existing style.css link, add:
+      <link rel="stylesheet" href="coursework.css">
+   b. Inside <nav class="nav"> add:
+      <a href="#coursework">Coursework</a>
+   c. Insert the section marked in coursework-section.html AFTER the existing
+      section with id="evidence" and BEFORE the existing section with
+      id="industry-talk".
+   Do not replace or delete any existing section.
+3. Keep the existing style.css unchanged. The new coursework.css file provides
+   only the extra styles for the added cards and the two new detail pages.
+4. Commit the changes to main. GitHub Pages will publish the new cards and
+   detail pages after deployment.
+
+REPORT LINKS
+Assignment 1 — Creative Thinking:
+https://github.com/yongjiarxin/S04-G11/blob/main/Assignment%201%20S04-G11.pdf
+
+Assignment 2 — ORTECH:
+https://github.com/yongjiarxin/S04-G11/blob/main/ORTECH%20REPORT.pdf
+
+IMPORTANT
+The reflections are portfolio-ready draft summaries based on the assignment
+topics shown. Please compare them with your actual report and adjust any
+personal experience details before final submission. The group PDFs may contain
+other members' personal details; keep them public only with the group's consent.
