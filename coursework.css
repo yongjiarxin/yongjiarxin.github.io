@@ -71,3 +71,27 @@
 .speaker-credit-row>a{margin-left:auto;color:var(--cyan);font-size:11px;white-space:nowrap}
 @media(max-width:900px){.report-reflection-layout{grid-template-columns:1fr}.report-viewer-panel{min-height:650px}.report-pdf-frame{height:560px}.report-reflection-panel{padding:16px}}
 @media(max-width:560px){.assignment-utm-logo{width:118px;height:42px}.assignment-utm-lockup strong{font-size:8px}.assignment-utm-lockup small{font-size:7px}.report-viewer-heading{align-items:flex-start;flex-direction:column}.report-pdf-frame{height:480px}.report-viewer-footer{align-items:flex-start;flex-direction:column}.speaker-credit-row{align-items:flex-start;flex-wrap:wrap}.speaker-credit-row>a{margin-left:73px}}
+
+
+/* Assignment 02 — ORTECH speaker and report experience */
+.assignment-two-hero{padding-top:34px;padding-bottom:25px}
+.assignment-two-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:28px;align-items:center}
+.assignment-two-intro{padding:18px 0 28px}
+.assignment-two-title-line{display:flex;align-items:flex-start;gap:17px}
+.assignment-two-index{font:500 13px 'DM Mono',monospace;color:#8ee8f4;border:1px solid rgba(125,221,242,.3);border-radius:9px;padding:10px 12px;margin-top:9px;background:rgba(17,119,156,.13)}
+.assignment-two-title-line h1{max-width:740px}
+.assignment-two-title-line h1 em{font-style:normal;background:linear-gradient(100deg,#a6a4ff,#72e4ed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.assignment-two-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:23px}
+.assignment-two-tags span{font:9px 'DM Mono',monospace;letter-spacing:.07em;color:#b9d7e8;border:1px solid var(--line);border-radius:30px;padding:8px 11px;background:rgba(10,25,48,.5)}
+.ortech-speaker-portrait{margin:0;position:relative;min-height:315px;height:100%;max-height:390px;border:1px solid rgba(130,218,244,.34);border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#f7faff,#dcebf6 65%,#0b477b);box-shadow:0 22px 55px rgba(0,0,0,.25)}
+.ortech-speaker-portrait:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(180deg,transparent 47%,rgba(4,13,31,.88) 100%)}
+.ortech-speaker-portrait img{width:100%;height:100%;min-height:315px;max-height:390px;display:block;object-fit:cover;object-position:center 19%}
+.ortech-speaker-portrait figcaption{position:absolute;z-index:2;left:20px;right:16px;bottom:18px;color:#fff;display:flex;flex-direction:column;gap:5px}
+.ortech-speaker-portrait figcaption span{font:9px 'DM Mono',monospace;letter-spacing:.16em;color:#83e4f2}
+.ortech-speaker-portrait figcaption strong{font-size:19px;letter-spacing:-.03em}
+.ortech-speaker-portrait figcaption small{font-size:10px;color:#d6e5f4}
+.assignment-two-layout{padding-bottom:0}
+.assignment-two-takeaway{margin-top:18px;margin-bottom:76px;padding:23px 26px;border:1px solid rgba(111,216,237,.24);border-radius:14px;background:linear-gradient(110deg,rgba(19,48,82,.75),rgba(17,28,58,.68))}
+.assignment-two-takeaway p{max-width:1000px;margin:10px 0 0;font:17px/1.7 Georgia,serif;color:#e4efff}
+@media(max-width:900px){.assignment-two-hero-grid{grid-template-columns:minmax(0,1fr) minmax(220px,.7fr);gap:18px}.ortech-speaker-portrait{min-height:280px}.ortech-speaker-portrait img{min-height:280px}}
+@media(max-width:680px){.assignment-two-hero-grid{grid-template-columns:1fr}.assignment-two-intro{padding-bottom:0}.ortech-speaker-portrait{max-width:420px;width:100%;height:310px;min-height:310px;margin:0 auto 15px}.ortech-speaker-portrait img{height:310px;min-height:310px}.assignment-two-title-line h1{font-size:clamp(34px,10vw,52px)}.assignment-two-takeaway{padding:18px}.assignment-two-takeaway p{font-size:15px}}
